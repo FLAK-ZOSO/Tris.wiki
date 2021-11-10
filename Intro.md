@@ -17,3 +17,7 @@ In particular, according to [Wikipedia](https://en.wikipedia.org/wiki/Tic-tac-to
 * 91 distinct positions are won by (X)
 * 44 distinct positions are won by (O)
 * 3 distinct positions are drawn
+
+## (O) combinations...
+...are less than (X) combinations, since the (X) always moves first.<br>
+So I chose the computer to be the (O) player, to prevent computer to always start with the same move.
